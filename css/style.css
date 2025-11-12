@@ -1,0 +1,39 @@
+img{
+    margin: 5px;
+    width: 160px;
+    height: 145px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.7)
+}
+img:hover{
+    margin: 5px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+    transform: scale(1.1);
+}
+body{
+    color: white;
+    background-color: black;
+}
+.header{
+    text-align: center;
+    background-color: rgb(40, 18, 119);
+}
+.nav{
+
+color: rgb(255, 255, 255);
+text-decoration: none;
+}
+.nav:hover{
+    text-decoration: underline;
+}
+article{
+    background-color: rgb(10, 8, 129);
+}
+hr{
+    color: white;
+}
+h2{
+    text-align: center;
+}
+footer{
+    text-align: center;
+}
